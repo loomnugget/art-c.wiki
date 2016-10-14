@@ -1,8 +1,8 @@
 ### [**Home**](https://github.com/loomnugget/art-c/wiki)
 
 ### [**Models**](https://github.com/loomnugget/art-c/wiki/Models)
-  - [User Model]()
-  - [Artist Model]()
+  - [User Model](https://github.com/loomnugget/art-c/wiki/User-Model)
+  - [Artist Model](https://github.com/loomnugget/art-c/wiki/Artist-Model)
   - [Gallery Model]()
   - [Listing Model]()
   - [Image Model]()
