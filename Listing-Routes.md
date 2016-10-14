@@ -1,7 +1,7 @@
 
-### **Listing**
+## **Listing**
 
-  #### Create _Listing_
+### Create _Listing_
   ```
   #/api/gallery/:galleryID/listing
   ```
@@ -24,7 +24,7 @@
     }
     ```
 
-  #### Find _Listing_
+### Find _Listing_
   ```
   #/api/gallery/:galleryID/listing/:listingID
   ```
@@ -47,7 +47,7 @@
     }
     ```
 
-  #### Update _Listing_
+### Update _Listing_
   ```
   #/api/gallery/:galleryID/listing/:listingID
   ```
@@ -70,7 +70,7 @@
     }
     ```
 
-  #### Destroy _Listing_
+### Destroy _Listing_
   ```
   #/api/gallery/:galleryID/listing/:listingID
   ```
@@ -91,7 +91,7 @@
     {}
     ```
 
-  #### Add _Image_ to _Listing_
+### Add _Image_ to _Listing_
   ```
   #/api/listing/:listingID/photo
   ```
@@ -114,7 +114,7 @@
      }
     ```
 
-  #### Remove _Image_ from _Listing_
+### Remove _Image_ from _Listing_
   ```
   #/api/listing/:listingID/photo/:photoID
   ```
