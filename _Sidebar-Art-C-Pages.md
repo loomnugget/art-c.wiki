@@ -4,5 +4,5 @@
 - [**User Routes**](https://github.com/loomnugget/art-c/wiki/User-Routes)
 - [**Artist Routes**](https://github.com/loomnugget/art-c/wiki/Artist-Routes)
 - [**Gallery Routes**](https://github.com/loomnugget/art-c/wiki/Gallery-Routes)
-- [**Listing Routes**]()
-- [**Image Routes**]()
+- [**Listing Routes**](https://github.com/loomnugget/art-c/wiki/Listing-Routes)
+- [**Image Routes**](https://github.com/loomnugget/art-c/wiki/Image-Routes)
