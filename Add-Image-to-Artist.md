@@ -1,4 +1,4 @@
-### Adding Image to Artist
+### Add Image to Artist
   ```
   #/api/artist/:artistID/photo
   ```
