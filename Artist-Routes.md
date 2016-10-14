@@ -168,7 +168,7 @@ Finds _Artist Object_ with authorized user's **artistID** and updates object pro
     ```
 
 ### Add _Image_ to _Artist_
-Creates new _Image Object_ and attaches a reference to associated _Artist Object_.
+Creates new _Image Object_ and attaches reference to associated _Artist Object_.
 
   ```
   #/api/artist/:artistID/photo
@@ -188,7 +188,9 @@ Creates new _Image Object_ and attaches a reference to associated _Artist Object
     }
     ```
 
-  #### Remove _Image_ from _Artist Profile_
+### Remove _Image_ from _Artist_
+Destroys _Image Object_ and removes reference from associated _Artist Object_.
+
   ```
   #/api/artist/:artistID/photo/:photoID
   ```
