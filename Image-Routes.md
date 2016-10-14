@@ -1,7 +1,7 @@
 
 ## **Image**
 
-### Adding an Image to Artist Profile
+### Add Image to Artist
   ```
   #/api/artist/:artistID/photo
   ```
@@ -24,7 +24,7 @@
     }
     ```
 
-### Remove an Image from Artist Profile
+### Remove Image from Artist
   ```
   #/api/artist/:artistID/photo/:photoID
   ```
@@ -45,7 +45,7 @@
     {}
     ```
 
-### Adding an Image to Gallery
+### Add Image to Gallery
   ```
   #/api/gallery/:galleryID/photo
   ```
@@ -62,7 +62,7 @@
     }
     ```
 
-### Remove an Image from Gallery
+### Remove Image from Gallery
   ```
   #/api/gallery/:galleryID/photo/:photoID
   ```
@@ -83,7 +83,7 @@
     {}
     ```
 
-### Adding an Image to Listing
+### Add Image to Listing
   ```
   #/api/listing/:listingID/photo
   ```
@@ -106,7 +106,7 @@
     }
     ```
 
-### Remove an Image from Listing
+### Remove Image from Listing
   ```
   #/api/listing/:listingID/photo/:photoID
   ```
