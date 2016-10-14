@@ -11,3 +11,12 @@
     ```json
 
     ```
+
+  - Expected _Response_
+    - status: `200`
+    - body:
+    ```json
+    {
+
+    }
+    ```
