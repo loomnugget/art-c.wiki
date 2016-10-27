@@ -3,9 +3,9 @@
 ### [**Models**](https://github.com/loomnugget/art-c/wiki/Models)
   - [User Model](https://github.com/loomnugget/art-c/wiki/User-Model)
   - [Artist Model](https://github.com/loomnugget/art-c/wiki/Artist-Model)
-  - [Gallery Model]()
-  - [Listing Model]()
-  - [Image Model]()
+  - [Gallery Model](https://github.com/loomnugget/art-c/wiki/Gallery-Model)
+  - [Listing Model](https://github.com/loomnugget/art-c/wiki/Listing-Model)
+  - [Image Model](https://github.com/loomnugget/art-c/wiki/Image-Model)
 
 ### [**Routes**]()
 - [**User Routes**](https://github.com/loomnugget/art-c/wiki/User-Routes)
