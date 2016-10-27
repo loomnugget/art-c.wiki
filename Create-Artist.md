@@ -1,5 +1,4 @@
 
-### Create _Artist_
 Creates new _Artist Object_ with data from associated _User Object_.
 
   ```
